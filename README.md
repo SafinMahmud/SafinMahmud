@@ -3,7 +3,7 @@
 # 💫 About Me:
 AI Engineer with 5+ years of production software experience, based in Toronto, Canada  
 Building stateful LLM agents with human-in-the-loop workflows (LangGraph, LangChain, RAG)  
-Background in enterprise backend and data engineering (Django, PostgreSQL, SAP ERP integration)  
+Background in enterprise backend systems and data integration  
 MSc in Computer Science (Distinction) and published ML research  
 
 ## 🚀 Highlights:
@@ -12,7 +12,7 @@ MSc in Computer Science (Distinction) and published ML research
 - **SOC Copilot** (Splunk AI Hackathon): AI security assistant for SPL query generation and MITRE ATT&CK-mapped incident reports (Ollama, FastAPI, Next.js, GCP)  
 - **AI Interview Coach:** interview prep with resume upload, OpenAI-generated questions, Whisper transcription and live feedback  
 - Led a zero-downtime Vue 2 to Vue 3 migration of an exam-grading platform used by North American universities  
-- Architected a Django/Vue.js rebate management system and SAP ERP ETL pipeline for monthly financial reporting  
+- Architected a Django/Vue.js rebate management system that processes SAP ERP sales data for monthly financial reporting  
 
 ## 🧠 Open Source Contributions:
 - **Sentry**
