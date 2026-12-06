@@ -3,7 +3,7 @@
 # 💫 About Me:
 AI Engineer with 5+ years of production software experience, based in Toronto, Canada  
 Building stateful LLM agents with human-in-the-loop workflows (LangGraph, LangChain, RAG)  
-Background in enterprise backend systems and data integration  
+Full-stack background across frontend, backend, databases and deployment, plus enterprise data integration  
 MSc in Computer Science (Distinction) and published ML research  
 
 ## 🚀 Highlights:
